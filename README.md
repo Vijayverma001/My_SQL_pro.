@@ -40,7 +40,7 @@ The project includes SQL queries for:
 
 The SQL queries and analysis are available in the following document:
 
-📁 [View SQL Analysis PDF](Pizza_Sales_SQL_Analysis.pdf)
+📁 [View SQL Analysis PDF] [pizza_sales.pdf](https://github.com/Vijaydasani777/Pizza-Sales-SQL-Analysis/commit/43474a5cc63f6846050a280806dc613b1b70ca71)
 
 ## 🔍 Key Insights
 
@@ -60,4 +60,4 @@ The analysis helps identify:
 Data Analyst | SQL | Excel | Power BI | Python
 
 - GitHub: [Vijay Dasani](https://github.com/Vijaydasani7777)
-- LinkedIn: https://www.linkedin.com/in/vijay-dasani-72b99a314 
+- LinkedIn:[vijay dasani](https://www.linkedin.com/in/vijay-dasani-72b99a314) 
